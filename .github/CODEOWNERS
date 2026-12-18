@@ -13,9 +13,9 @@
 /worker/                 @LOGIN_WORKER
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @DragonStrike0
+/compose.yml             @DragonStrike0
+/stack.yml               @DragonStrike0
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @LOGIN_OPS
