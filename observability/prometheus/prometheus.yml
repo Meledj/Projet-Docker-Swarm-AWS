@@ -1,7 +1,7 @@
 # Configuration Prometheus pour `docker compose` (en Swarm : prometheus.swarm.yml)
 global:
   scrape_interval: 5s
-  evaluation_interval: 15s
+  evaluation_interval: 5s
 
 scrape_configs:
   - job_name: prometheus
@@ -11,3 +11,11 @@ scrape_configs:
   # TODO(ops): ajouter les jobs `api` (api:8000, chemin /metrics) et `worker` (worker:9100).
   #   Astuce : dns_sd_configs (type A) découvre aussi les replicas d'un `--scale`.
   #   Doc : https://prometheus.io/docs/prometheus/latest/configuration/configuration/#dns_sd_config
+  - job_name: api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api:8000"]
+  - job_name: worker
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["worker:9100"]
