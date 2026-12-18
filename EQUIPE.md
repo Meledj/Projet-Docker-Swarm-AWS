@@ -1,6 +1,6 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : Meledj LASME - Naël DOWLUT- Maxime COLIN - Enzo CACOTE
 
 **Dépôt** : https://github.com/<owner>/<repo>
 
