@@ -28,7 +28,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_OPS | CI & Ops | Meledj LASME |
+| @Meledj | CI & Ops | Meledj LASME |
 
 <!--
 Règles :
