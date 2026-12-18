@@ -16,7 +16,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @enzoca81 | Worker | Enzo Caçote |
 
 ### Rôle 3 — Plateforme
 
