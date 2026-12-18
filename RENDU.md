@@ -44,23 +44,23 @@
 
 > …
 
-## 3. Rôle Plateforme — @…
+## 3. Rôle Plateforme — DragonStrike0…
 
 **Q1.** Pourquoi le worker n'est-il **pas** sur le réseau `front` ? Quel risque concret cela évite-t-il ?
 
-> …
+> Le worker n'a aucune raison de recevoir du trafic : il consomme SQS et écrit dans DynamoDB, tout sur back. Le laisser hors de front réduit la surface d'attaque : un client, ou un conteneur compromis sur front, ne peut pas joindre son port de métriques 9100 ni l'utiliser comme rebond vers Floci. Seule l'API fait le pont entre les deux réseaux. Vérifié par ./scripts/check.sh infra (« worker non attaché à front »).
 
 **Q2.** Named volume ou bind mount : lequel avez-vous utilisé pour quoi, et pourquoi ?
 
-> …
+> Named volumes (floci-data, prometheus-data, grafana-data) pour les données : gérés par Docker, persistants après un down/up, indépendants de l'arborescence de l'hôte. Testé : un bucket créé survit à docker compose restart floci. Bind mounts en lecture seule (:ro) pour les fichiers de config du dépôt (init-aws.sh, prometheus.yml, provisioning Grafana) : on les versionne et on les modifie dans Git, le conteneur ne doit pas pouvoir les changer.
 
 **Q3.** Pourquoi `docker stack deploy` a-t-il besoin d'une registry, alors que `docker compose` non ?
 
-> …
+> docker compose tourne sur une seule machine et peut utiliser une image construite localement (build:). docker stack deploy ignore build: : les tâches peuvent être planifiées sur n'importe quel nœud du Swarm, et chaque nœud doit pouvoir télécharger l'image. Il faut donc une registry accessible à tous les nœuds. Ici, localhost:5000, lancée par swarm-up.sh.
 
 **Q4.** Les Docker secrets n'existent qu'en mode Swarm. Où se trouve le secret dans le conteneur, et en quoi est-ce mieux qu'une variable d'environnement ?
 
-> …
+> Le secret est monté en fichier dans /run/secrets/<nom>, sur un tmpfs (en mémoire, jamais écrit sur disque), et seulement dans les services qui le déclarent (init, api, worker). Contrairement à une variable d'environnement, il n'apparaît pas dans docker inspect, il n'est pas hérité par les processus enfants, et il ne fuit pas dans les logs ou les dumps d'environnement. Il est chiffré au repos dans le Raft du Swarm. Vérification : docker exec <conteneur api> ls -l /run/secrets.
 
 ## 4. Rôle CI & Ops — @…
 
