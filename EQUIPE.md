@@ -10,13 +10,13 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @LOGIN_API | API | Maxime Colin |
 
 ### Rôle 2 — Worker
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @LOGIN_WORKER | Worker | Enzo Caçote |
 
 ### Rôle 3 — Plateforme
 
