@@ -10,13 +10,13 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @libetsdelay-code | API | Maxime Colin |
 
 ### Rôle 2 — Worker
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @enzoca81 | Worker | Enzo Caçote |
 
 ### Rôle 3 — Plateforme
 
