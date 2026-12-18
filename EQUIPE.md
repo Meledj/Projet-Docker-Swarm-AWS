@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @libetsdelay-code | API | Maxime Colin |
+| @LOGIN_API | API | <nom prénom> |
 
 ### Rôle 2 — Worker
 

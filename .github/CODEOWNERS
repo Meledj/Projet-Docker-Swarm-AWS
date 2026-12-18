@@ -7,7 +7,7 @@
 # docs/, tests/ et RENDU.md n'ont pas de propriétaire : toute l'équipe les relit.
 
 # Rôle 1 — API
-/api/                    @libetsdelay-code
+/api/                    @LOGIN_API
 
 # Rôle 2 — Worker
 /worker/                 @enzoca81
