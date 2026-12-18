@@ -3,7 +3,7 @@
 
 > Source de vérité partagée par l'API, le worker, la plateforme et la CI.
 >
-> Validé par : API ☑ · Worker ☐ · Plateforme ☑ · CI & Ops ☐
+> Validé par : API ☑ · Worker ☑ · Plateforme ☑ · CI & Ops ☑
 
 ## Ressources AWS (Floci)
 
