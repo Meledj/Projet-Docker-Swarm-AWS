@@ -22,7 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @DragonStrike0 | Plateforme | Naël Dowlut |
 
 ### Rôle 4 — CI & Ops
 
